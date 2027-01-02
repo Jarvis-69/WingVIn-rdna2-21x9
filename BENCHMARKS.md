@@ -37,6 +37,7 @@ Radeon RX 6900 XT, Ryzen 9 5900X, 32 GB, Windows 11, 3440x1440, HDR10, FSR 4 ups
 - **The mod hardly shows** on these views: one thing, a metal hut, was clearly more detailed. What it does for aiming, moving shadows and tree transitions was not tested here.
 - No halo and no missing texture was seen. Flicker cannot be judged on still pictures.
 
+## Release r5 against the original program
 
 2 January 2027, the program of r5 and the original 0.1.22 program, both with the settings of r5 and HDR on, Quality, XeSS. Each program had one run to warm up, which is not counted, then the order was original, r5, r5, original. WingVIn switches mods off for both benchmarks.
 
